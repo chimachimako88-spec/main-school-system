@@ -1,0 +1,205 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --sidebar-w: 200px;
+  --header-h: 72px;
+  --background: #f9fafb;
+  
+  --ink: #1f1f1f;
+  --ink-soft: #5b6270;
+  --ink-faint: #9aa1ac;
+  --forest:     #1F3A2E;   /* primary / sidebar */
+
+  --surface: #ffffff;
+  --surface-alt: #f6f7f9;
+  --border: #e8eaed;
+
+  --brand: #4338ca;      /* indigo */
+  --brand-dark: #362e9e;
+  --brand-tint: #eeecfb;
+
+  --danger: #dc2626;
+  --danger-tint: #fdecec;
+
+  font-size: 16px;
+}
+html{
+    font-family: 'roboto',sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+    /* background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.6)), url(/image/back.jpg); */
+    background-repeat: no-repeat;
+    background-position: center;
+    /* background: var(--background); */
+}
+.mainCard{
+    width: 600px;
+    height: 550px;
+    padding: 0 2rem;
+    align-items: center;
+    box-shadow: 0 0 5px rgba(53, 52, 52, 0.356);
+    border-radius: 10px;
+    /* background: var(--background); */
+}
+.mainCard .logo{
+  display: flex;
+  justify-content: center;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+.head{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 2rem;
+}
+.head i{
+    font-size: 40px;
+    color: #008547;
+    background-color: rgba(42, 163, 72, 0.199);
+    padding: 2rem;
+    border-radius: 50%;
+}
+.head h2{
+    font-size: 20px;
+    padding-top: 1rem;
+    padding-bottom: 0.5rem;
+    color: #1c6947;
+}
+.head p{
+    width: 270px;
+    font-size: 15px;
+    text-align: center;
+    color: #1F3A2E;
+    margin-bottom: 1.5rem;
+}
+.form-group{
+    position: relative;
+     height: 90px; 
+}
+#mailIcon{
+    position: absolute;
+    right: 95%;
+    top: 48%;
+    color: #2e2e2eb4;
+}
+
+.form-group label{
+    font-size: 15px;
+    top: 1.4rem;
+    color: #000;
+    transition: 0.1s ease-out;
+    pointer-events: none;
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+    
+}
+.form-group input:first-child{
+    margin-bottom: 1.5rem;
+}
+.input{
+    width: 100%;
+    padding: 18px 50px;
+    font-size: 18px;
+    border-radius: 15px;
+    border: 1px solid rgba(192, 191, 191, 0.486);
+    outline: none;
+    background: transparent;
+    margin-top: 0.3rem;
+
+}
+.input::placeholder{
+    font-size: 14px;
+}
+.form-group input:focus{
+    border-color: royalblue;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+
+}
+
+ .form-group input::placeholder{
+    color: #9ca3af;
+ }
+#resetbtn{
+    background: none;
+    width: 100%;
+    padding: 18px;
+    border: none;
+    background-color: #029151;
+    color: #f6f7f9;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: 0.3s ease-out;
+    margin-top: 1rem;
+    font-size: 16px;
+}
+#resetbtn:hover{
+    background-color: #017e43;
+    border-radius: 10px;
+}
+.last{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+}
+.last p{
+    padding: 1rem;
+    color: #1F3A2E;  
+}
+.last a{
+    font-size: 16px;
+    font-family: 'Roboto flex', sans-serif;
+    text-decoration: none;
+    color: #029151;
+}
+
+.note #remember{
+    cursor: pointer;
+}
+.note a{
+    text-decoration: none;
+    text-align: right;
+    display: flex;
+    justify-content: end;
+    font-size: 14px;
+}
+#icon{
+  animation: spin-animation 1s linear infinite;
+  display: inline-block;
+  cursor: not-allowed;
+}
+
+/* The CSS animation rule */
+@keyframes spin-animation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.bodd{
+    border-color: #c02525;
+}
+
+.error-message{
+    color: #dc2626;
+    font-size: 14px;
+}
+#formError{
+    text-align: center;
+    font-size: 14px;
+}

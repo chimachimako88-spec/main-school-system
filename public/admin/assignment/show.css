@@ -1,0 +1,92 @@
+:root{
+    --usedOfften-color: #009879;
+    --usedOfftenHover-color: #008369;
+}
+
+.container{
+    display: grid;
+    grid-template-columns:200px 1fr  1fr 1fr;
+    grid-template-areas: "aside header header header"
+    "aside main main main";
+    grid-template-rows: 0.2fr 3fr;
+    height: 100%;
+}
+aside{
+   grid-area: aside;
+    height: 100%;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.header{
+
+    grid-area: header;
+    height: 70px;
+}
+.main{
+grid-area: main;
+height: 100%;
+padding: 0 2rem;
+background-color: #f9f9f9; 
+
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    margin: 25px 0;
+    min-width: 400px;
+    border-spacing: 0;
+    font-family: 'Roboto flex',sans-serif;
+    font-size: 0.9rem;
+    background: #fff;
+    gap: 1rem;
+}
+
+table thead th{
+
+     color: #000;
+    font-size: 17px;
+    font-weight: 700;
+    text-align: left;
+    padding: 12px 15px;
+    background-color: #fff;
+    font-weight: 800;
+    border: 1px solid rgba(0, 0, 1, 0.11);
+    white-space: nowrap;
+}
+table tbody td{
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #1a1919;
+    border: 1px solid rgba(0, 0, 1, 0.11);
+    vertical-align: middle;
+    font-family: 'Monserrat',sans-serif;  
+}
+
+table:last-child{
+    margin-top: 5rem;
+}
+table:last-child thead th{
+
+     color: #000;
+    font-size: 17px;
+    font-weight: 700;
+    text-align: left;
+    padding: 12px 15px;
+    background-color: #009879;
+    font-weight: 800;
+    border: 1px solid rgba(0, 0, 1, 0.11);
+    white-space: nowrap;
+}
+table:last-child tbody td:last-child{
+    display: flex;
+    gap: 0.5rem;
+}
+table:last-child tbody td:last-child button{
+    background: none;
+    border: none;
+}

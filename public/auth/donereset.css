@@ -1,0 +1,351 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --sidebar-w: 200px;
+  --header-h: 72px;
+  --background: #f9fafb;
+  
+  --ink: #1f1f1f;
+  --ink-soft: #5b6270;
+  --ink-faint: #9aa1ac;
+  --forest:     #1F3A2E;   /* primary / sidebar */
+
+  --surface: #ffffff;
+  --surface-alt: #f6f7f9;
+  --border: #e8eaed;
+
+  --brand: #4338ca;      /* indigo */
+  --brand-dark: #362e9e;
+  --brand-tint: #40f54f;
+
+  --danger: #dc2626;
+  --danger-tint: #fdecec;
+
+  font-size: 16px;
+}
+html{
+    font-family: 'roboto',sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fd70df;
+    height: 100dvh;
+    /* background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.6)), url(/image/back.jpg); */
+    background-repeat: no-repeat;
+    background-position: center;
+    /* background: var(--background); */
+}
+.mainCard{
+    width: 500px;
+    height: 500px;
+    padding: 0 2rem;
+    padding-top: 2rem;
+    align-items: center;
+    box-shadow: 0 0 5px rgba(53, 52, 52, 0.363);
+    border-radius: 10px;
+    /* background: var(--background); */
+    background-color: #fff;
+}
+.head{
+ display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.iconH{
+ background-color: rgba(33, 139, 74, 0.363);
+  padding: 1.5rem;
+  border-radius: 50%;
+  animation: change 2s cubic-bezier(0.1, 0.8, 0.3, 1);
+  transition: 0.3s ease-in;
+}
+.head h2{
+  font-size: 20px;
+  color: #1F3A2E;
+  padding-top: 1rem;
+  padding-bottom: 0.5rem;
+}
+.head p{
+  color: #0d5231;
+  font-size: 16px;
+  text-align: center;
+  width: 70%;
+  padding-bottom: 2rem;
+}
+.head i{
+  font-size: 50px;
+  text-align: center;
+  color: #017e43;
+  /* animation: shakeAndSpeedIn 2s ease-out 0.1s 2 alternate forwards; */
+   /* Using shorthand: name | duration | timing-function | fill-mode */
+  animation: shakeAndSpeedIn 3s cubic-bezier(0.1, 0.8, 0.3, 1) forwards;
+  
+  /* Hardware acceleration for smooth skew and transform calculations */
+  will-change: transform, filter;
+  display: inline-block;
+}
+
+
+
+
+@keyframes change {
+    0%{
+        background-color: rgba(139, 33, 33, 0.363);
+        
+        transition: 0.3s ease;
+    }
+    30%{
+        background-color: rgba(139, 33, 33, 0.363);
+
+        transition: 0.3s ease; 
+
+    }
+    60%{
+        background-color: rgba(33, 139, 68, 0.363);
+    }
+    90%{
+        background-color: rgba(44, 33, 139, 0.363);
+    }
+}
+
+
+/* 1. Define the hard-entry shake and speed timeline */
+@keyframes shakeAndSpeedIn {
+  0% {
+    /* No opacity property used: icon starts at 100% visibility */
+    transform: scale(0.3) skewX(-25deg) translateX(-80px);
+    filter: blur(5px); /* Motion blur simulates extreme speed */
+  }
+  25% {
+    transform: scale(1.2) skewX(12deg) translateX(20px) rotate(-6deg);
+    filter: blur(0px); /* Sharp focus directly after entry impact */
+  }
+  40% {
+    transform: scale(1) skewX(-6deg) translateX(-12px) rotate(5deg);
+  }
+  55% {
+    transform: scale(1) skewX(3deg) translateX(8px) rotate(-3deg);
+  }
+  70% {
+    transform: scale(1) skewX(-1deg) translateX(-4px) rotate(2deg);
+  }
+  85% {
+    transform: scale(1) translateX(2px) rotate(-1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) skewX(0deg) translateX(0) rotate(0deg);
+  }
+}
+
+/* 2. Apply the hard entry animation to your icon */
+.speed-entry-hard {
+ 
+}
+
+
+
+.iconH {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;  /* Adjust width/height depending on icon size */
+  height: 100px; 
+  box-sizing: border-box;
+}
+
+
+
+/* 1. Define the combined shaking and fading-in timeline */
+/* @keyframes shakeAndFadeIn {
+  0% {
+    opacity: 1;
+    transform: scale(0.8) translateX(0);
+  }
+  15% {
+    transform: scale(1) translateX(-6px) rotate(-3deg);
+  }
+  30% {
+    transform: translateX(5px) rotate(3deg);
+  }
+  45% {
+    transform: translateX(-4px) rotate(-2deg);
+  }
+  60% {
+    transform: translateX(3px) rotate(2deg);
+  }
+  75% {
+    transform: translateX(-2px) rotate(-1deg);
+  }
+  90% {
+    opacity: 0.5;
+
+    transform: translateX(1px) rotate(1deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1) translateX(0) rotate(0deg);
+  }
+} */
+
+/* 2. Apply the animation shorthand to your icon class */
+/* .shaking-icon { */
+  /* Using shorthand: name | duration | timing-function | fill-mode */
+  /* animation: shakeAndFadeIn 0.8s ease-out forwards; */
+  
+  /* Optional: Ensures smooth rendering during fast transforms */
+  /* will-change: transform, opacity; 
+  display: inline-block; 
+} */
+
+
+/* 
+@keyframes slideIn {
+  0% {
+    transform: translateX(0) scale(1);
+    color: yellow;
+  }
+  50% {
+    background-color: blue;
+  }
+  100% {
+    transform: translateX(200px) scale(1.2);
+  }
+} */
+
+.form-group{
+    position: relative;
+     height: 90px; 
+}
+#mailIcon{
+    position: absolute;
+    right: 95%;
+    top: 45%;
+    color: #2e2e2eb4;
+}
+#passIcon{
+    position: absolute;
+    right: 95%;
+    top: 40%;
+    color: #2e2e2eb4;
+}
+.password-toggle{
+   position: absolute; 
+  top: 40%;
+  left: 85%;
+  background: none;
+   border: none;
+  padding: 0.3rem;
+  cursor: pointer;
+}
+.form-group label{
+    font-size: 15px;
+    top: 1.4rem;
+    color: #000;
+    transition: 0.1s ease-out;
+    pointer-events: none;
+    
+}
+.form-group input:first-child{
+    margin-bottom: 1.5rem;
+}
+.input{
+    width: 100%;
+    padding: 18px 50px;
+    font-size: 18px;
+    border-radius: 15px;
+    border: 1px solid rgba(192, 191, 191, 0.486);
+    outline: none;
+    background: transparent;
+
+}
+.input::placeholder{
+    font-size: 14px;
+}
+.form-group input:focus{
+    border-color: royalblue;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+
+}
+/* input:focus ~ label, 
+input:not(:placeholder-shown) ~ label{
+    top: -1.2rem;
+    left: 0.1rem;
+    color: rgba(0, 0, 0, 0.829);
+} */
+ .form-group input::placeholder{
+    color: #9ca3af;
+ }
+#resetbtn{
+    background: none;
+    width: 100%;
+    padding: 18px;
+    border: none;
+    background-color: #029151;
+    color: #f6f7f9;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: 0.3s ease-out;
+    margin-top: 1rem;
+    font-size: 16px;
+}
+#submit:hover{
+    background-color: #017e43;
+    border-radius: 10px;
+}
+.note{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+}
+.note #remember{
+    cursor: pointer;
+}
+.note a{
+    text-decoration: none;
+    text-align: right;
+    display: flex;
+    justify-content: end;
+    font-size: 14px;
+}
+.note a:hover{
+    text-decoration: underline;
+}
+#icon{
+  animation: spin-animation 1s linear infinite;
+  display: inline-block;
+  cursor: not-allowed;
+}
+
+/* The CSS animation rule */
+@keyframes spin-animation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.bodd{
+    border-color: #c02525;
+}
+
+.error-message{
+    color: #dc2626;
+    font-size: 14px;
+}
+#formError{
+    text-align: center;
+    font-size: 14px;
+}

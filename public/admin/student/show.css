@@ -1,0 +1,195 @@
+
+:root{
+    --usedOfften-color: #009879;
+    --usedOfftenHover-color: #008369;
+}
+
+.container{
+    display: grid;
+    grid-template-columns:200px 1fr  1fr 1fr;
+    grid-template-areas: "aside header header header"
+    "aside main main main";
+    grid-template-rows: 0.2fr 3fr;
+    height: 100%;
+}
+aside{
+   grid-area: aside;
+    height: 100%;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.header{
+
+    grid-area: header;
+    height: 70px;
+}
+.main{
+grid-area: main;
+height: 100%;
+font-family: 'Roboto',sans-serif;
+}
+.main .top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main .top p{
+    font-size: 20px;
+    color: #01861e;
+    font-family: 'Roboto flex',sans-serif;
+}
+.main .top a{
+    text-decoration: none;
+    background-color: #5c5c5c;
+    color: #fff;
+    padding: 0.2rem 0.5rem;
+    border-radius: 5px;
+}
+.card{
+    display: flex;
+justify-content: space-between;
+gap: 2rem;
+}
+fieldset{
+    width: 50%;
+}
+legend{
+    background-color: blue;
+    padding: 0.5rem 0.7rem;
+    color: #fff;
+    border-radius: 5px;
+}
+.first{
+    width: 60%;
+}
+.first .cards{
+    display: flex;
+}
+.second{
+width: 40%;
+}
+.first table{
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    font-family: 'Roboto',sans-serif;
+}
+fieldset th, td{
+    text-align: left;
+}
+fieldset td,th{
+    padding: 5px 15px;
+}
+fieldset td{
+    padding-bottom: 30px;
+    font-size: 14px;
+}
+fieldset thead tr{
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+
+
+
+
+
+table:nth-child(3){
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    margin: 20px 0;
+    font-family: 'Rubik', sans-serif;
+    font-size: 0.9rem;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    border-radius: 8px 8px 0 0;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    overflow-x: none;
+}
+table:nth-child(3) thead tr{
+    background-color: var(--usedOfften-color);
+    color: #fff;
+    text-align: left;
+}
+table:nth-child(3) th:last-child{
+    width: 150px;
+}
+table:nth-child(3) th, td{
+    padding: 12px 15px;
+    /* border-right: 1px solid #dddddd; */
+}
+table:nth-child(3) th:first-child, td:first-child{
+    width: 20px;
+    /* border-right: 1px solid #dddddd; */
+}
+table:nth-child(3) th:nth-child(5), td:nth-child(5){
+    padding-right: 4rem;
+}
+table:nth-child(3) th:nth-child(6), td:nth-child(6){
+    padding-left: 3rem;
+}
+table:nth-child(3) th:nth-child(7), td:nth-child(7){
+    padding-left: 3rem;
+}
+table:nth-child(3) tbody tr{
+    border-bottom: 1px solid #dddddd;
+}
+table:nth-child(3) tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+table:nth-child(3) tbody tr:last-of-type {
+    border-bottom: 2px solid var(--usedOfften-color);
+}
+table:nth-child(3) tbody td:nth-child(7){
+    display: flex;
+    gap: 0.5rem;
+} 
+table:nth-child(3) tbody td a{
+    text-decoration: none;
+    color: #000;
+}
+table:nth-child(3) tbody td form{
+    cursor: pointer;
+    background-color: #dc3545;
+    padding: 0.2rem 0.3rem;
+    text-align: center;
+    border-radius: 5px;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+}
+table:nth-child(3) tbody td form:hover{
+    background-color: #bb2837;
+}
+table:nth-child(3) tbody td:last-child{
+    display: flex;
+    gap: 0.5rem;
+}
+table:nth-child(3) tbody td:last-child button:first-child{
+    background-color: #007bff;
+    padding: 0.1rem 0.5rem;
+    text-align: center;
+    border-radius: 5px;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    cursor: pointer;
+    border: none;
+}
+table:nth-child(3) tbody td:last-child button:nth-child(2){
+    background-color: #f59e0b;
+     padding: 0.1rem 0.5rem;
+    text-align: center;
+    border-radius: 5px;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    cursor: pointer;
+    border: none;
+}
+table:nth-child(3) tbody td:last-child button:nth-child(2):hover{
+    background-color: #ec9600;
+}
+table:nth-child(3) tbody td:last-child button:first-child:hover{
+    background-color: #0269d8;
+}

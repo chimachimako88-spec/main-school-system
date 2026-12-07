@@ -1,0 +1,206 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --sidebar-w: 200px;
+  --header-h: 72px;
+  --background: #f9fafb;
+  
+  --ink: #1f1f1f;
+  --ink-soft: #5b6270;
+  --ink-faint: #9aa1ac;
+  --forest:     #1F3A2E;   /* primary / sidebar */
+
+  --surface: #ffffff;
+  --surface-alt: #f6f7f9;
+  --border: #e8eaed;
+
+  --brand: #4338ca;      /* indigo */
+  --brand-dark: #362e9e;
+  --brand-tint: #eeecfb;
+
+  --danger: #dc2626;
+  --danger-tint: #fdecec;
+
+  font-size: 16px;
+}
+html{
+    font-family: 'roboto',sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+    /* background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.6)), url(/image/back.jpg); */
+    background-repeat: no-repeat;
+    background-position: center;
+    /* background: var(--background); */
+}
+.mainCard{
+    width: 600px;
+    height: 500px;
+    padding: 0 2rem;
+    align-items: center;
+    box-shadow: 0 0 5px rgba(53, 52, 52, 0.363);
+    border-radius: 10px;
+    /* background: var(--background); */
+    background-color: #fff;
+}
+.mainCard .logo{
+  display: flex;
+  justify-content: center;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+.form-group{
+    position: relative;
+     height: 90px; 
+}
+#mailIcon{
+    position: absolute;
+    right: 95%;
+    top: 45%;
+    color: #2e2e2eb4;
+}
+#passIcon{
+    position: absolute;
+    right: 95%;
+    top: 40%;
+    color: #2e2e2eb4;
+}
+.password-toggle{
+   position: absolute; 
+  top: 40%;
+  left: 85%;
+  background: none;
+   border: none;
+  padding: 0.3rem;
+  cursor: pointer;
+}
+.form-group label{
+    font-size: 15px;
+    top: 1.4rem;
+    color: #000;
+    transition: 0.1s ease-out;
+    pointer-events: none;
+    
+}
+.form-group input:first-child{
+    margin-bottom: 1.5rem;
+}
+.input{
+    width: 100%;
+    padding: 18px 50px;
+    font-size: 18px;
+    border-radius: 15px;
+    border: 1px solid rgba(192, 191, 191, 0.486);
+    outline: none;
+    background: transparent;
+
+}
+.input::placeholder{
+    font-size: 14px;
+}
+.form-group input:focus{
+    border-color: royalblue;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+
+}
+/* input:focus ~ label, 
+input:not(:placeholder-shown) ~ label{
+    top: -1.2rem;
+    left: 0.1rem;
+    color: rgba(0, 0, 0, 0.829);
+} */
+ .form-group input::placeholder{
+    color: #9ca3af;
+ }
+#submit{
+    background: none;
+    width: 100%;
+    padding: 18px;
+    border: none;
+    background-color: #029151;
+    color: #f6f7f9;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: 0.3s ease-out;
+    margin-top: 1rem;
+    font-size: 16px;
+}
+#submit:hover{
+    background-color: #017e43;
+    border-radius: 10px;
+}
+.note{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+}
+.note #remember{
+    cursor: pointer;
+}
+.note a{
+    text-decoration: none;
+    text-align: right;
+    display: flex;
+    justify-content: end;
+    font-size: 14px;
+}
+.note a:hover{
+    text-decoration: underline;
+}
+#icon{
+  animation: spin-animation 1s linear infinite;
+  display: inline-block;
+  cursor: not-allowed;
+}
+
+/* The CSS animation rule */
+@keyframes spin-animation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.error-message{
+    color: #dc2626;
+    font-size: 14px;
+    min-height: 18px;
+}
+#formError{
+    text-align: center;
+    font-size: 14px;
+}
+
+.input.is-invalid,
+.input.is-invalid:focus {
+    border-color: #c02525;
+    box-shadow: 0 0 0 3px rgba(192, 37, 37, 0.12);
+}
+
+.input.shake {
+    animation: login-shake 0.35s ease-in-out;
+}
+
+@keyframes login-shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-7px); }
+    40%, 80% { transform: translateX(7px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .input.shake {
+        animation: none;
+    }
+}

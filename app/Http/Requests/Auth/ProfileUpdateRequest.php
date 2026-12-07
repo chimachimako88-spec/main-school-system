@@ -1,0 +1,27 @@
+<?php
+
+namespace App\Http\Requests\Auth;
+
+use Illuminate\Foundation\Http\FormRequest;
+
+class ProfileUpdateRequest extends FormRequest
+{
+    public function authorize(): bool
+    {
+        // Change to true if authorization is handled elsewhere (like your auth.active middleware)
+        return true;
+    }
+
+    public function rules(): array
+    {
+        return [
+            'first_name' => ['required', 'string', 'max:255'],
+            'last_name' => ['required', 'string', 'max:255'],
+            'email' => ['required', 'string', 'lowercase', 'email', 'max:255'],
+            'username' => ['required', 'string', 'max:255'],
+            'phone_number' => ['nullable', 'string'],
+            'gender' => ['nullable', 'string'],
+            'date_of_birth' => ['nullable', 'date'],
+        ];
+    }
+}

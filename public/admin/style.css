@@ -1,0 +1,147 @@
+:root {
+    --primary: #4361ee;
+    --success: #2ec4b6;
+    --warning: #ff9f1c;
+    --danger: #e71d36;
+    --dark: #2b2d42;
+    --light: #f8f9fa;
+    --gray: #ced4da;
+    --border-radius: 8px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: var(--dark);
+    
+}
+
+/* Sidebar & Navigation */
+
+
+
+/* Main Container */
+.main{
+    width: 100%;
+   
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--gray);
+}
+
+main {
+    padding: 30px;
+    overflow-y: auto;
+}
+
+/* Cards & Tables */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--gray);
+}
+
+th {
+    background-color: var(--light);
+    font-weight: 600;
+}
+
+/* Badges & Buttons */
+.badge {
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+.badge.paid { background-color: #d8f3dc; color: #2d6a4f; }
+.badge.pending { background-color: #ffead0; color: #b7791f; }
+
+.btn {
+    padding: 8px 16px;
+    border-radius: var(--border-radius);
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.2s;
+}
+.btn-primary { background-color: var(--primary); color: white; }
+.btn-secondary { background-color: #6c757d; color: white; }
+.btn-danger { background-color: var(--danger); color: white; }
+.btn:hover { opacity: 0.9; }
+
+/* Forms */
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--gray);
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+}
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+.form-row .form-group {
+    flex: 1;
+}
+
+/* Invoice Specific Preview */
+.invoice-box {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border: 1px solid var(--gray);
+    border-radius: var(--border-radius);
+}
+.invoice-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+.text-right { text-align: right; }

@@ -1,0 +1,289 @@
+:root{
+    --usedOfften-color: #009879;
+    --usedOfftenHover-color: #008369;
+}
+
+.container{
+    display: grid;
+    grid-template-columns:200px 1fr  1fr 1fr;
+    grid-template-areas: "aside header header header"
+    "aside main main main";
+    grid-template-rows: 0.2fr 3fr;
+    height: 100%;
+}
+aside{
+   grid-area: aside;
+    height: 100%;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.header{
+
+    grid-area: header;
+    height: 70px;
+}
+.main{
+grid-area: main;
+height: 100%;
+padding: 0 1rem;
+}
+.main .top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Roboto',sans-serif;
+    padding: 1.5rem 0;
+}
+.main .top .first{
+    display: flex;
+    flex-direction: column;
+}
+.main .top .h4{
+    font-size: 30px;
+    font-family: 'Roboto flex',sans-serif;
+    font-weight: 600;
+    color: #313131;
+}
+.main .top .p{
+   font-size: 20px;
+   color: #575757;
+   font-weight: 300;
+    font-family: 'Roboto condensed',sans-serif;
+    padding-top: 0.5rem;
+}
+.main .top a{
+    text-decoration: none;
+    background-color: var(--usedOfften-color);
+    color: #fff;
+    padding: 0.5rem 0.5rem;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.main .top a:hover{
+     background-color: blue;
+    text-decoration: underline;
+    
+    
+}
+.main .subCon{
+ display: flex;
+ gap: 1rem;
+ border: 2px solid #bebdbd;
+ width: 96%;
+ height: 100px;
+ justify-content: center;
+ align-items: center;
+ font-family: 'Roboto', sans-serif;
+ background-color: rgba(0,0,0,0.1);
+ border-radius: 5px;
+ padding-right: 2rem;
+ align-items: center;
+}
+.main .subCon form{
+ width: 100%;
+  display: flex;
+ align-items: center;
+ justify-content: space-between;
+ align-items: center;
+}
+.main .subCon form .card{
+    display: flex;
+    flex-direction: column;
+}
+.main .subCon form input{
+    width: 450px;
+    height: 40px;
+    border: 2px solid #bebdbd;
+    border-radius: 5px;
+}
+.main .subCon form input{
+    width: 250px;
+    height: 40px;
+    border: 2px solid #bebdbd;
+    border-radius: 5px;
+    outline: none;
+    padding-left: 1rem;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 1s all;
+}
+.main .subCon form input:focus{
+    outline: none;
+    outline: 2px solid #bebcbc;
+}
+input::placeholder{
+    font-size: 16px;
+}
+.main .subCon .one{
+    margin-left: 1rem;
+}
+.main .subCon .one label{
+    padding-bottom: 0.5rem;
+    color: #313131;
+}
+.main .subCon form select{
+    width: 150px;
+    height: 40px;
+    border: 2px solid #bebdbd;
+    border-radius: 5px;
+    outline: none;
+    padding-left: 1rem;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 1s all;
+    color: #3d3d3d;
+}
+.main .subCon form .third button{
+  background-color: var(--usedOfften-color);
+  border: none;
+  font-size: 16px;
+  padding: 0.5rem 0.7rem;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+}
+.main .subCon form .third button:hover{
+    background-color: var(--usedOfftenHover-color);
+}
+.main .subCon form .fourth a{
+    background-color: #313131;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 0.7rem;
+    border-radius: 5px;
+}
+.main .dcon{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 1.3rem;
+}
+.main .dcon .card{
+    margin-top: 2rem;
+    width: 47%;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px var(--usedOfften-color);
+    text-align: center;
+    overflow: auto;
+}
+.main .dcon .card h4{
+    font-family: 'Roboto flex', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+.main .con{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    overflow-x: auto;
+    
+}
+.main .card .tittle{
+    background-color: #dddddd;
+    font-family: 'Roboto', sans-serif;
+    margin-top: 3rem;
+    font-size: 18px;
+    color: #333;
+    padding: 1rem 1rem;
+    border-top-left-radius: 10px;    
+    border-top-right-radius: 10px;    
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    margin: 20px 0;
+    font-family: 'Rubik', sans-serif;
+    font-size: 0.9rem;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    border-radius: 8px 8px 0 0;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    overflow-x: auto;
+}
+thead tr{
+    background-color: var(--usedOfften-color);
+    color: #fff;
+    text-align: left;
+}
+th:last-child{
+    width: 150px;
+}
+th, td{
+    padding: 12px 15px;
+    /* border-right: 1px solid #dddddd; */
+}
+th:first-child, td:first-child{
+    width: 20px;
+    /* border-right: 1px solid #dddddd; */
+}
+th:nth-child(5), td:nth-child(5){
+    padding-right: 4rem;
+}
+th:nth-child(6), td:nth-child(6){
+    padding-left: 3rem;
+}
+th:nth-child(7), td:nth-child(7){
+    padding-left: 3rem;
+}
+tbody tr{
+    border-bottom: 1px solid #dddddd;
+}
+tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+tbody tr:last-of-type {
+    border-bottom: 2px solid var(--usedOfften-color);
+}
+table tbody td:nth-child(7){
+    display: flex;
+    gap: 0.5rem;
+} 
+table tbody td a{
+    text-decoration: none;
+    color: #000;
+}
+table tbody td form{
+    cursor: pointer;
+    background-color: #dc3545;
+    padding: 0.2rem 0.3rem;
+    text-align: center;
+    border-radius: 5px;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+}
+table tbody td form:hover{
+    background-color: #bb2837;
+}
+table tbody td:last-child{
+    display: flex;
+    gap: 0.5rem;
+}
+table tbody td:last-child button:first-child{
+    background-color: #007bff;
+    padding: 0.1rem 0.5rem;
+    text-align: center;
+    border-radius: 5px;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    cursor: pointer;
+    border: none;
+}
+table tbody td:last-child button:nth-child(2){
+    background-color: #f59e0b;
+     padding: 0.1rem 0.5rem;
+    text-align: center;
+    border-radius: 5px;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    cursor: pointer;
+    border: none;
+}
+table tbody td:last-child button:nth-child(2):hover{
+    background-color: #ec9600;
+}
+table tbody td:last-child button:first-child:hover{
+    background-color: #0269d8;
+}

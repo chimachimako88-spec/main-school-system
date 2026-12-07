@@ -1,0 +1,139 @@
+
+:root{
+    --usedOfften-color: #009879;
+    --usedOfftenHover-color: #008369;
+}
+
+.container{
+    display: grid;
+    grid-template-columns:200px 1fr  1fr 1fr;
+    grid-template-areas: "aside header header header"
+    "aside main main main";
+    grid-template-rows: 0.2fr 3fr;
+    height: 100%;
+}
+aside{
+   grid-area: aside;
+    height: 100%;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.header{
+
+    grid-area: header;
+    height: 70px;
+}
+.main{
+grid-area: main;
+height: 100%;
+padding: 0 0.5rem;
+}
+fieldset{
+    background-color: #f9f9f9;
+    border: 2px solid var(--usedOfften-color);
+    padding: 20px;
+    height: 600px;
+    font-family: 'Roboto', sans-serif;
+    margin-left: 0.5rem auto;
+    border-bottom: none;
+}
+legend{
+    background-color: var(--usedOfften-color);
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+}
+.one{
+    /* border-bottom: 2px solid var(--usedOfften-color); */
+    /* box-shadow: 0 0 5px var(--usedOfftenHover-color); */
+    height: 90px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 4rem;
+}
+
+.ini svg{
+    fill: #627b9b;
+    width: 50px;
+    height: 50px;
+    stroke: #6d84a3;
+    stroke-width: 0.5px;
+    stroke-linejoin: round;
+    stroke-color: red;
+}
+.conn{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+table{
+    border-collapse: collapse;
+    font-family: 'Rubik', sans-serif;
+    font-size: 0.9rem;
+    padding-top: 2rem;
+}
+thead tr{
+    
+    color: #333;
+    text-align: left;
+}
+th{
+     font-weight: 500;
+    color: #696868;
+     font-size: 13px;
+}
+td{
+     padding-bottom: 40px;
+    font-weight: 600;
+    color: #3a3a3a;
+}
+tbody tr{
+
+}
+tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+tbody tr:last-of-type {
+    
+}
+table tbody td:nth-child(7){
+    display: flex;
+    gap: 0.5rem;
+} 
+table tbody td a{
+    text-decoration: none;
+    color: #000;
+}
+table tbody td form{
+    cursor: pointer;
+    color: red;
+}
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    font-family: 'Roboto condensed', sans-serif;
+}
+.top p{
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--usedOfften-color);
+}
+.top a{
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    background-color: #5a5959;
+    padding: 0.4rem 0.7rem;
+    color: #fff;
+    border-radius: 5px;
+}

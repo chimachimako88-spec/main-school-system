@@ -1,0 +1,47 @@
+.form-group{
+    position: relative;
+}
+#passwordToggle{
+    position: absolute;
+    left: 90%;
+    top: 50%;
+    padding: 5px;
+    background: none;
+    border: none;
+    color: blue;
+    cursor: pointer;
+
+}
+#passwordToggle:focus{
+    border: none;
+}
+#passwordToggles{
+    position: absolute;
+     left: 90%;
+    top: 50%;
+    padding: 5px;
+    background: none;
+    border: none;
+    color: blue;
+    cursor: pointer;
+}
+#passwordToggles:focus{
+    border: none;
+}
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.btn a{
+  color: #b43737;
+}
+.btn button{
+  color: #fff;
+  background-color: #364aa5;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
